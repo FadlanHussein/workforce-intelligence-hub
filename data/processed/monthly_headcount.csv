@@ -1,0 +1,85 @@
+month,department,opening_headcount,hires,exits,closing_headcount
+2026-01-01,Operations,131,4,2,133
+2026-01-01,Sales,89,1,2,88
+2026-01-01,Technology,69,1,0,70
+2026-01-01,Customer Service,44,0,0,44
+2026-01-01,Finance,39,0,1,38
+2026-01-01,Marketing,29,1,1,29
+2026-01-01,Human Resources,19,1,2,18
+2026-02-01,Operations,133,3,2,134
+2026-02-01,Sales,88,0,0,88
+2026-02-01,Technology,70,0,3,67
+2026-02-01,Customer Service,44,0,1,43
+2026-02-01,Finance,38,0,1,37
+2026-02-01,Marketing,29,1,0,30
+2026-02-01,Human Resources,18,0,0,18
+2026-03-01,Operations,134,2,2,134
+2026-03-01,Sales,88,3,2,89
+2026-03-01,Technology,67,0,2,65
+2026-03-01,Customer Service,43,0,0,43
+2026-03-01,Finance,37,3,0,40
+2026-03-01,Marketing,30,0,0,30
+2026-03-01,Human Resources,18,0,0,18
+2026-04-01,Operations,134,0,1,133
+2026-04-01,Sales,89,1,0,90
+2026-04-01,Technology,65,1,0,66
+2026-04-01,Customer Service,43,1,0,44
+2026-04-01,Finance,40,0,3,37
+2026-04-01,Marketing,30,0,0,30
+2026-04-01,Human Resources,18,0,0,18
+2026-05-01,Operations,133,4,1,136
+2026-05-01,Sales,90,3,0,93
+2026-05-01,Technology,66,1,3,64
+2026-05-01,Customer Service,44,2,0,46
+2026-05-01,Finance,37,0,0,37
+2026-05-01,Marketing,30,0,1,29
+2026-05-01,Human Resources,18,1,0,19
+2026-06-01,Operations,136,3,1,138
+2026-06-01,Sales,93,0,0,93
+2026-06-01,Technology,64,2,0,66
+2026-06-01,Customer Service,46,1,1,46
+2026-06-01,Finance,37,1,1,37
+2026-06-01,Marketing,29,2,0,31
+2026-06-01,Human Resources,19,0,0,19
+2026-07-01,Operations,138,2,0,140
+2026-07-01,Sales,93,1,1,93
+2026-07-01,Technology,66,0,1,65
+2026-07-01,Customer Service,46,1,0,47
+2026-07-01,Finance,37,0,2,35
+2026-07-01,Marketing,31,2,1,32
+2026-07-01,Human Resources,19,2,0,21
+2026-08-01,Operations,140,2,1,141
+2026-08-01,Sales,93,1,2,92
+2026-08-01,Technology,65,1,1,65
+2026-08-01,Customer Service,47,3,0,50
+2026-08-01,Finance,35,1,1,35
+2026-08-01,Marketing,32,0,0,32
+2026-08-01,Human Resources,21,0,0,21
+2026-09-01,Operations,141,0,1,140
+2026-09-01,Sales,92,3,4,91
+2026-09-01,Technology,65,1,1,65
+2026-09-01,Customer Service,50,0,1,49
+2026-09-01,Finance,35,1,1,35
+2026-09-01,Marketing,32,0,0,32
+2026-09-01,Human Resources,21,1,0,22
+2026-10-01,Operations,140,3,1,142
+2026-10-01,Sales,91,3,0,94
+2026-10-01,Technology,65,0,1,64
+2026-10-01,Customer Service,49,0,0,49
+2026-10-01,Finance,35,2,1,36
+2026-10-01,Marketing,32,0,0,32
+2026-10-01,Human Resources,22,0,0,22
+2026-11-01,Operations,142,3,2,143
+2026-11-01,Sales,94,1,0,95
+2026-11-01,Technology,64,1,0,65
+2026-11-01,Customer Service,49,1,0,50
+2026-11-01,Finance,36,0,0,36
+2026-11-01,Marketing,32,1,0,33
+2026-11-01,Human Resources,22,0,0,22
+2026-12-01,Operations,143,0,2,141
+2026-12-01,Sales,95,0,1,94
+2026-12-01,Technology,65,0,0,65
+2026-12-01,Customer Service,50,0,0,50
+2026-12-01,Finance,36,0,1,35
+2026-12-01,Marketing,33,0,0,33
+2026-12-01,Human Resources,22,0,0,22
